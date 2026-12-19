@@ -4,6 +4,8 @@ A Mac menu-bar colour picker.
 
 **[Download the latest version](https://github.com/ozgurdesign/pipette/releases/latest)** · [ozgur.ca](https://ozgur.ca/projects/pipette)
 
+![Pipette for macOS](screenshots/pipette.gif)
+
 ## What it does
 
 Press ⌃⌥⌘P and the macOS magnifier appears. Click to copy the colour under it as an sRGB hex code, like `#3A7BD5`, or press Esc to cancel. The menu bar icon lists your last 10 colours with swatches, and clicking one copies it again. Change the shortcut in Settings, or open `pipette://pick` to start the picker from Shortcuts, BetterTouchTool or a script.
